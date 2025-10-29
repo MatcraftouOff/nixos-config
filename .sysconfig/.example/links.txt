@@ -1,0 +1,20 @@
+ /home/matcraftou/.sysconfig to /etc/nixos:
+
+   ln -s ~/.sysconfig /etc/nixos
+
+
+
+
+
+#From there it is not applicable
+
+themes,fonts and icons:
+
+  mkdir ~/.setup
+  ln -s ~/.setup/customization/fonts ~/.local/share/fonts
+  ln -s ~/.setup/customization/icons ~/.local/share/icons
+  ln -s ~/.setup/customization/themes ~/.local/share/themes
+  ln -s ~/.setup/customization/gtk-themes ~/.themes
+  ln -s ~/.setup/customization/icons2 ~/.icons
+  ln -s /home/matcraftou/.setup/customization/plasmathemes ~/.local/share/plasma/desktoptheme
+  ln -s /home/matcraftou/.setup/customization/kvantum ~/.config/Kvantum
